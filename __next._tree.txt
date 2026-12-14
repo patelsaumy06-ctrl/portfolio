@@ -1,4 +1,4 @@
 :HL["/portfolio/_next/static/chunks/3ne23nvoob-nu.css","style"]
 :HL["/portfolio/_next/static/media/geist_latin-s.p.3rd3ws2mg35i0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/assets/coder_avatar_preview.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"d-7LCWsyFI4jEY8q7B0U2"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"_UQ6n_WA8W1gnPjFRWztn"}
